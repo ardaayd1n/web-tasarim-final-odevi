@@ -1,0 +1,370 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    padding: 25px 20px 15px;
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+}
+a {
+    color: black;
+}
+
+.baglanti {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.baglanti a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.baglanti a:hover {
+    border-bottom: 2px solid #9b0127;
+}
+
+.logo {
+    margin-right: 75px;
+    color: #9b0127;
+    text-decoration: none;
+    font-size: 34px;
+    font-weight: bolder;
+}
+
+hr {
+    max-width: 1200px;
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #dddddd;
+    margin: 15px auto;
+}
+
+.bas {
+    display: flex;
+    margin: 20px auto;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #eaeaea;
+    max-width: 1200px;
+    width: 100%;
+    align-items: center;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.bas > img {
+    height: 620px;
+    max-width: 480px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.fiyat {
+    color: #9b0127;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.aciklama {
+    text-align: center;
+    max-width: 550px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.beden {
+    height: 36px;
+    width: 65px;
+    border: 1px solid #cccccc;
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+    font-weight: bolder;
+}
+
+.renk {
+    height: 35px;
+    width: 65px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border 0.2s ease;
+}
+
+.bir {
+    background-color: black;
+}
+
+.iki {
+    background-color: beige;
+}
+
+.uc {
+    background-color: red;
+}
+
+.sepet {
+    height: 55px;
+    padding: 15px;
+    max-width: 350px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 18px;
+    background-color: gray;
+    color: rgb(255, 255, 255);
+    font-weight: bolder;
+    font-size: 19px;
+    cursor: pointer;
+    transition: background-color 0.4s ease;
+    margin: 15px 0 25px;
+}
+
+.sepet:hover {
+    background-color: #474747;
+}
+
+.bedenler,
+.renkler {
+    min-height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.boyut {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 550px;
+    width: 100%;
+}
+
+.altyazilar {
+    background-color: lightgray;
+    padding: 20px;
+    max-width: 500px;
+    width: 100%;
+    border-radius: 18px;
+}
+
+.renkyazi,
+.bedenyazi {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.gizle {
+    display: none;
+}
+
+#small:checked ~ .bedenler label[for="small"],
+#medium:checked ~ .bedenler label[for="medium"],
+#large:checked ~ .bedenler label[for="large"] {
+    background-color: #9b0127;
+    color: white;
+    border-color: #9b0127;
+}
+
+#black:checked ~ .renkler label[for="black"],
+#white:checked ~ .renkler label[for="white"],
+#red:checked ~ .renkler label[for="red"] {
+    border: 2px solid darkred;
+}
+
+.bunlari {
+    text-align: center;
+    margin: 0;
+}
+
+.butonlar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    padding: 0 20px;
+}
+
+.hepsi {
+    text-decoration: none;
+    color: #9b0127;
+    border: 1px solid #9b0127;
+    width: 120px;
+    height: 35px;
+    border-radius: 8px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.hepsi:hover {
+    background-color: #9b0127;
+    color: white;
+}
+
+/* CSS Grid Benzer Ürünler */
+.urunlerkutusu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 25px auto 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.urunlerkutusu a {
+    text-decoration: none;
+}
+
+.urunlerkutusu h3 {
+    color: black;
+    margin: 10px 0 4px;
+}
+
+.urunresimleri {
+    height: 280px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.urunkutulari {
+    cursor: pointer;
+    background-color: #eceaea;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.4s ease;
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.urunkutulari:hover {
+    transform: translateY(-10px) scale(1.01);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eceaea;
+    min-height: 270px;
+    padding: 25px 40px;
+    border-top: 1px solid rgba(0, 0, 0, 0.192);
+    margin-top: 55px;
+}
+
+.sol {
+    margin-left: 75px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sol a {
+    color: #9b0127;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sag {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-right: 50px;
+}
+
+.sag a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+
+.sag a:hover {
+    border-bottom: 2px solid #9b0127;
+}
+
+@media (max-width: 992px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .baglanti {
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .bas {
+        flex-direction: column;
+    }
+
+    .bas > img {
+        height: 450px;
+    }
+
+    .urunlerkutusu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .urunlerkutusu {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 25px 15px;
+    }
+
+    .sol,
+    .sag {
+        margin: 0;
+    }
+}

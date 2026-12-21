@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    padding: 25px 20px 15px;
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+}
+
+.baglanti {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.baglanti a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.baglanti a:hover {
+    border-bottom: 2px solid #9b0127;
+}
+
+.logo {
+    margin-right: 75px;
+    color: #9b0127;
+    text-decoration: none;
+    font-size: 34px;
+    font-weight: bolder;
+}
+
+.secili {
+    border-bottom: 2px solid #9b0127;
+}
+
+hr {
+    max-width: 1200px;
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #dddddd;
+    margin: 15px auto;
+}
+
+.yazilar {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    width: 100%;
+}
+
+.ana {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.ana img {
+    max-width: 600px;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border: 2px solid black;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.baglantilar {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.baglantilar a {
+    text-decoration: none;
+    color: #9b0127;
+    font-weight: bolder;
+    border: 1px solid #9b0127;
+    height: 40px;
+    width: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.4s ease, color 0.4s ease;
+    border-radius: 13px;
+}
+
+.baglantilar a:hover {
+    background-color: #9b0127;
+    color: white;
+}
+
+.uretimanabaslik {
+    font-weight: bolder;
+    text-align: center;
+}
+
+/* CSS Grid Üretim Süreçleri */
+.uretim {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    text-align: center;
+    gap: 25px;
+}
+
+.uretimatolye,
+.uretimhazirlanma,
+.uretimguven {
+    display: flex;
+    align-items: center;
+    background-color: #eceaea;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.uretimatolye:hover,
+.uretimguven:hover {
+    transform: translateX(-10px);
+}
+
+.uretimhazirlanma:hover {
+    transform: translateX(10px);
+}
+
+.resimlers {
+    max-width: 500px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.yazilara {
+    display: flex;
+    flex-direction: column;
+    max-width: 650px;
+    width: 100%;
+    justify-content: center;
+    padding: 35px;
+}
+
+.sss {
+    text-align: center;
+}
+
+.sorular {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+    margin: auto;
+    background-color: #eceaea;
+    max-width: 750px;
+    width: 100%;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.sorular details {
+    background-color: #e0dbdb;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.sorular details summary {
+    font-weight: bolder;
+    cursor: pointer;
+}
+.iletisimkalin {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eceaea;
+    min-height: 270px;
+    padding: 25px 40px;
+    border-top: 1px solid rgba(0, 0, 0, 0.192);
+    margin-top: 40px;
+}
+
+.sol {
+    margin-left: 75px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sol a {
+    color: #9b0127;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sag {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-right: 50px;
+}
+
+.sag a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+
+.sag a:hover {
+    border-bottom: 2px solid #9b0127;
+}
+
+@media (max-width: 992px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .baglanti {
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .ana {
+        flex-direction: column;
+    }
+
+    .uretimatolye,
+    .uretimhazirlanma,
+    .uretimguven {
+        flex-direction: column;
+    }
+
+    .uretimhazirlanma {
+        flex-direction: column-reverse;
+    }
+}
+
+@media (max-width: 600px) {
+    .sorular {
+        padding: 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 25px 15px;
+    }
+
+    .sol,
+    .sag {
+        margin: 0;
+    }
+}

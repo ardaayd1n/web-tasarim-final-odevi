@@ -1,0 +1,249 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    padding: 25px 20px 15px;
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+}
+
+.baglanti {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.baglanti a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.baglanti a:hover {
+    border-bottom: 2px solid #9b0127;
+}
+
+.logo {
+    margin-right: 75px;
+    color: #9b0127;
+    text-decoration: none;
+    font-size: 34px;
+    font-weight: bolder;
+}
+
+.secili {
+    border-bottom: 2px solid #9b0127;
+}
+
+hr {
+    max-width: 1200px;
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #dddddd;
+    margin: 15px auto;
+}
+
+.konum,
+.baslik,
+.altbaslik {
+    text-align: center;
+    padding: 0 15px;
+}
+
+.konum,
+.altbaslik {
+    color: darkgray;
+}
+
+.iletisimler {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+    padding: 0 20px;
+    align-items: start;
+}
+
+.iletisimbilgi {
+    background-color: #eaeaea;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.iletisimbilgi p:last-child {
+    color: #666666;
+}
+
+.mesaj {
+    background-color: #eaeaea;
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+    width: 100%;
+    gap: 12px;
+    padding: 25px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.mesaj label {
+    font-weight: 600;
+    align-self: flex-start;
+    max-width: 320px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.mesaj input {
+    height: 36px;
+    max-width: 320px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #cccccc;
+    padding: 5px 10px;
+    background-color: #ffffff;
+    color: black;
+    outline-color: #9b0127;
+}
+
+.mesaj select {
+    height: 36px;
+    max-width: 320px;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+    padding: 0 8px;
+    outline-color: #9b0127;
+}
+
+.mesaj textarea {
+    height: 90px;
+    max-width: 320px;
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+    border-radius: 8px;
+    resize: vertical;
+    outline-color: #9b0127;
+}
+
+.mesaj button {
+    height: 50px;
+    max-width: 220px;
+    width: 100%;
+    border-radius: 25px;
+    border: none;
+    background-color: #9b0127;
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.4s ease;
+}
+
+.mesaj button:hover {
+    background-color: rgb(88, 0, 0);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eceaea;
+    min-height: 270px;
+    padding: 25px 40px;
+    border-top: 1px solid rgba(0, 0, 0, 0.192);
+    margin-top: 55px;
+}
+
+.sol {
+    margin-left: 75px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sol a {
+    color: #9b0127;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sag {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-right: 50px;
+}
+
+.sag a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+
+.sag a:hover {
+    border-bottom: 2px solid #9b0127;
+}
+
+@media (max-width: 992px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .baglanti {
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .iletisimler {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 25px 15px;
+    }
+
+    .sol,
+    .sag {
+        margin: 0;
+    }
+}
+textarea {
+    font-family: sans-serif;
+}
